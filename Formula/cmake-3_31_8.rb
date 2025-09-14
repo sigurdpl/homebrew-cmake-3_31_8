@@ -1,4 +1,4 @@
-class Cmake < Formula
+class Cmake3318 < Formula
   desc "Cross-platform make"
   homepage "https://www.cmake.org/"
   url "https://github.com/Kitware/CMake/releases/download/v3.31.6/cmake-3.31.6.tar.gz"
